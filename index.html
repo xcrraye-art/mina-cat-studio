@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mina’s 3D design portfolio and three very curious cats.">
+<title>Mina — 3D Creator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=swing6">
+<script src="cats.js?v=pose5" defer></script>
+<script src="contact.js" defer></script>
+<script src="site.js?v=swing6" defer></script>
+</head>
+<body>
+<main>
+  <section id="home" class="hero" aria-label="Mina, 3D Creator">
+    <header class="nav wrap">
+      <a class="mark" href="#home" aria-label="Mina home"><span>M</span> MINA<span class="accent">.</span></a>
+      <button type="button" class="nav-contact" data-open-contact>Contact</button>
+    </header>
+    <div class="hero-title wrap">
+      <p class="overline"><span></span> INDEPENDENT 3D CREATOR</p>
+      <h1>HI, I’M MINA<span>.</span></h1>
+    </div>
+    <div id="stage" class="stage" aria-label="Interactive cat stage">
+      <div class="spotlight"></div>
+      <div id="shadow" class="shadow"></div>
+      <canvas id="cat" role="img" aria-label="Dark longhair cat, seated"></canvas>
+      <div id="cat-hit" aria-hidden="true"></div>
+      <img id="fallback" src="assets/dark-rest-5.webp" alt="Dark longhair cat" hidden>
+    </div>
+    <div class="hero-bottom wrap">
+      <p class="tagline">A 3D creator driven by crafting striking and unforgettable projects.</p>
+      <div class="cat-controls">
+        <div class="selectors" role="group" aria-label="Choose a cat">
+          <button type="button" data-cat="0" aria-pressed="true"><img src="assets/dark-thumb.webp" alt=""><span>Dark Longhair</span></button>
+          <button type="button" data-cat="1" aria-pressed="false"><img src="assets/light-thumb.webp" alt=""><span>Light Longhair</span></button>
+          <button type="button" data-cat="2" aria-pressed="false"><img src="assets/tuxedo-thumb.webp" alt=""><span>Black &amp; White</span></button>
+        </div>
+        <div class="interaction"><span class="desktop-hint">Move your cursor <span aria-hidden="true">·</span> Drag to lift</span><span class="touch-hint">Touch and drag to lift</span><button id="lift" type="button" aria-pressed="false">Lift</button></div>
+        <span id="cat-status" class="sr-only" aria-live="polite"></span>
+      </div>
+      <button type="button" class="pill contact-hero" data-open-contact>Contact me</button>
+    </div>
+  </section>
+</main>
+<dialog id="contact" aria-labelledby="contact-title">
+  <form class="dialog-top" method="dialog">
+    <h2 id="contact-title">Project brief</h2>
+    <button class="outline">Close</button>
+  </form>
+  <div class="brief">
+    <label for="project-brief">Describe what you’d like to make, your timeline, and your budget.</label>
+    <textarea id="project-brief" rows="6" autofocus></textarea>
+    <button id="copy-brief" class="outline" type="button" disabled>Copy brief</button>
+    <span id="copy-status" class="sr-only" aria-live="polite"></span>
+  </div>
+</dialog>
+</body>
+</html>
+
